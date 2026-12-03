@@ -30,7 +30,7 @@ Plus a quiz with a shareable completion badge, a searchable glossary and a list 
 ## Features
 
 - One self-contained `index.html`: no build step, no framework
-- Dark developer theme with a light-mode switch
+- Calm, classic light design (inspired by the WordPress Twenty Ten look) with an optional dark mode
 - Syntax-highlighted Python, C#, shell and `SKILL.md` samples, each with a Copy button
 - Reading progress, "read" ticks and a side navigation rail
 - Hand-drawn SVG diagrams and an interactive agent-loop animation
